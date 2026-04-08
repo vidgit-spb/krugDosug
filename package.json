@@ -1,0 +1,18 @@
+{
+  "name": "krugdosug",
+  "version": "1.0.0",
+  "description": "Telegram bot for video note exchange with reactions and comments",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.0",
+    "dotenv": "^16.4.5",
+    "telegraf": "^4.16.3"
+  }
+}
